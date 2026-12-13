@@ -95,6 +95,28 @@
         "여행꿀템",
         "공병"
       ]
+    },
+    {
+      "no": "05",
+      "name": "EVOKME XHP160.2 손전등 LED 후레쉬 줌 써치라이트 (26650 10000mAh)",
+      "short": "줌 당기면 멀리까지 빛이 꽂히고, 돌리면 사방이 환해지는 충전식 고휘도 손전등",
+      "price": 39900,
+      "priceLabel": "39,900원",
+      "delivery": "로켓배송",
+      "badges": [
+        "로켓배송",
+        "33% 할인"
+      ],
+      "image": "assets/p05.png",
+      "link": "https://link.coupang.com/a/jrruFgNkiG",
+      "tags": [
+        "손전등",
+        "랜턴",
+        "후레쉬",
+        "캠핑",
+        "차박",
+        "정전대비"
+      ]
     }
   ]
 }
