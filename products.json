@@ -118,6 +118,29 @@
         "차박",
         "정전대비"
       ]
+    },
+    {
+      "no": "06",
+      "name": "존쿡델리미트 킬바사 소시지, 270g, 2개",
+      "short": "말발굽 모양 그대로 두툼하게 썰어 구우면 되는 정통 폴란드식 스모크 킬바사 (고기 함량 91.85%)",
+      "price": 12590,
+      "priceLabel": "12,590원",
+      "delivery": "로켓프레시",
+      "badges": [
+        "로켓프레시",
+        "25% 할인"
+      ],
+      "image": "assets/p06.png",
+      "link": "https://link.coupang.com/a/jrElTNKzi8",
+      "video": "https://www.youtube.com/shorts/Q8Y41SeP92g",
+      "tags": [
+        "킬바사",
+        "소시지",
+        "스모크소시지",
+        "파스타",
+        "원팬요리",
+        "캠핑요리"
+      ]
     }
   ]
 }
