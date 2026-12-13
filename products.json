@@ -1,0 +1,48 @@
+{
+  "channel": {
+    "name": "HOMEFIX",
+    "nameKo": "홈픽스",
+    "tagline": "우리집에 딱 필요한 꿀템만 픽!",
+    "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
+    "youtube": "https://www.youtube.com/@homepick.instaa"
+  },
+  "updated": "2026-12-13",
+  "products": [
+    {
+      "no": "01",
+      "name": "1+1 헬스와미 2IN1 바늘 실끼우개 + 실밥제거기",
+      "short": "바늘에 실 꿰기 + 옷에 붙은 실밥 떼기, 한 손에 쏙 들어오는 2IN1 수선 도구",
+      "price": 4900,
+      "priceLabel": "4,900원",
+      "delivery": "무료배송",
+      "badges": ["무료배송", "1+1 구성"],
+      "image": "assets/p01.jpg",
+      "link": "https://link.coupang.com/a/jrliRcUfPU",
+      "tags": ["바느질", "실끼우개", "실밥제거기", "수선", "옷수선", "부자재"]
+    },
+    {
+      "no": "02",
+      "name": "융풍 겨울 방한 털슬리퍼 EVA 방수 실내화",
+      "short": "물 부어도 안 젖는 EVA 방수 털슬리퍼, 바닥은 미끄럼 방지에 안감은 털로 따뜻하게",
+      "price": 13530,
+      "priceLabel": "13,530원",
+      "delivery": "로켓배송",
+      "badges": ["로켓배송", "무료배송"],
+      "image": "assets/p02.jpg",
+      "link": "https://link.coupang.com/a/jpABqoBXRk",
+      "tags": ["슬리퍼", "털슬리퍼", "방수", "겨울", "실내화", "거실화"]
+    },
+    {
+      "no": "03",
+      "name": "청정세상 붓으로 바르는 곰팡이 제거제 500g (붓포함)",
+      "short": "붓이 달려 있어 벽·실리콘 곰팡이에 바로 발라주는 500g 곰팡이 제거제",
+      "price": 14900,
+      "priceLabel": "14,900원",
+      "delivery": "로켓배송",
+      "badges": ["로켓배송", "붓 포함"],
+      "image": "assets/p03.jpg",
+      "link": "https://link.coupang.com/a/jrnmPtIrIa",
+      "tags": ["곰팡이", "곰팡이제거제", "욕실", "실리콘", "청소", "곰팡이제거"]
+    }
+  ]
+}
