@@ -358,10 +358,15 @@
       var ch = data.channel || {};
       if (ch.youtube) document.getElementById('ytLink').href = ch.youtube;
       if (ch.intro) document.getElementById('heroIntro').textContent = ch.intro;
-      state.all = (data.products || []).map(function (p) {
-        p._key = p.no + '-' + p.name;
-        return p;
-      });
+      state.all = (data.products || [])
+        .slice()
+        .sort(function (a, b) {
+          return (parseInt(b.no, 10) || 0) - (parseInt(a.no, 10) || 0);
+        })
+        .map(function (p) {
+          p._key = p.no + '-' + p.name;
+          return p;
+        });
       paint(state.all);
       countEl.textContent = '전체 ' + state.all.length + '개 상품';
     })
