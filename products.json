@@ -15,10 +15,20 @@
       "price": 4900,
       "priceLabel": "4,900원",
       "delivery": "무료배송",
-      "badges": ["무료배송", "1+1 구성"],
+      "badges": [
+        "무료배송",
+        "1+1 구성"
+      ],
       "image": "assets/p01.jpg",
       "link": "https://link.coupang.com/a/jrliRcUfPU",
-      "tags": ["바느질", "실끼우개", "실밥제거기", "수선", "옷수선", "부자재"]
+      "tags": [
+        "바느질",
+        "실끼우개",
+        "실밥제거기",
+        "수선",
+        "옷수선",
+        "부자재"
+      ]
     },
     {
       "no": "02",
@@ -27,10 +37,20 @@
       "price": 13530,
       "priceLabel": "13,530원",
       "delivery": "로켓배송",
-      "badges": ["로켓배송", "무료배송"],
+      "badges": [
+        "로켓배송",
+        "무료배송"
+      ],
       "image": "assets/p02.png",
       "link": "https://link.coupang.com/a/jpABqoBXRk",
-      "tags": ["슬리퍼", "털슬리퍼", "방수", "겨울", "실내화", "거실화"]
+      "tags": [
+        "슬리퍼",
+        "털슬리퍼",
+        "방수",
+        "겨울",
+        "실내화",
+        "거실화"
+      ]
     },
     {
       "no": "03",
@@ -39,10 +59,42 @@
       "price": 14900,
       "priceLabel": "14,900원",
       "delivery": "로켓배송",
-      "badges": ["로켓배송", "붓 포함"],
+      "badges": [
+        "로켓배송",
+        "붓 포함"
+      ],
       "image": "assets/p03.png",
       "link": "https://link.coupang.com/a/jrnmPtIrIa",
-      "tags": ["곰팡이", "곰팡이제거제", "욕실", "실리콘", "청소", "곰팡이제거"]
+      "tags": [
+        "곰팡이",
+        "곰팡이제거제",
+        "욕실",
+        "실리콘",
+        "청소",
+        "곰팡이제거"
+      ]
+    },
+    {
+      "no": "04",
+      "name": "루시아이 진공펌프 여행용 공병 세트 (펌프형 30ml 4개입)",
+      "short": "누르는 만큼 바닥이 올라와 마지막 한 방울까지 쓰는 진공 펌프 여행용 공병 세트",
+      "price": 12770,
+      "priceLabel": "12,770원",
+      "delivery": "로켓배송",
+      "badges": [
+        "로켓배송",
+        "정가 35% 할인"
+      ],
+      "image": "assets/p04.jpg",
+      "link": "https://link.coupang.com/a/jrqBALYuke",
+      "tags": [
+        "진공공병",
+        "여행공병",
+        "소분용기",
+        "여행준비물",
+        "여행꿀템",
+        "공병"
+      ]
     }
   ]
 }
