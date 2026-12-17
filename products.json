@@ -6,7 +6,7 @@
     "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
     "youtube": "https://www.youtube.com/@homepick.instaa"
   },
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "products": [
     {
       "no": "01",
@@ -163,6 +163,52 @@
         "스펀지밀대",
         "청소",
         "주방청소"
+      ]
+    },
+    {
+      "no": "08",
+      "name": "블루베리키친 파인애플 커터기",
+      "short": "꼭지만 자르고 돌려 넣으면 껍질과 코어가 한 번에 빠지는 스테인리스 파인애플 커터",
+      "price": 8910,
+      "priceLabel": "8,910원",
+      "delivery": "로켓배송",
+      "badges": [
+        "로켓배송",
+        "스테인리스"
+      ],
+      "image": "assets/p08.jpg",
+      "link": "https://link.coupang.com/a/jxTRGCypci",
+      "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
+      "tags": [
+        "파인애플",
+        "파인애플커터",
+        "파인애플커터기",
+        "파인애플손질",
+        "과일손질",
+        "주방도구"
+      ]
+    },
+    {
+      "no": "09",
+      "name": "석류 껍질 벗기기 도구 (돔형 프레스 + 씨앗 받침 볼)",
+      "short": "석류에 올려 눌러 돌리면 껍질이 갈라지고, 씨앗이 터지지 않은 채로 볼에 받아지는 도구",
+      "price": 9790,
+      "priceLabel": "9,790원",
+      "delivery": "무료배송",
+      "badges": [
+        "무료배송",
+        "볼 포함"
+      ],
+      "image": "assets/p09.jpg",
+      "link": "https://link.coupang.com/a/jxTRGGR12W",
+      "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
+      "tags": [
+        "석류",
+        "석류껍질",
+        "석류까는법",
+        "석류손질",
+        "과일손질",
+        "주방도구"
       ]
     }
   ]
