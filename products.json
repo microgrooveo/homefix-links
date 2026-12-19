@@ -6,7 +6,7 @@
     "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
     "youtube": "https://www.youtube.com/@homepick.instaa"
   },
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "products": [
     {
       "no": "01",
@@ -208,6 +208,29 @@
         "석류까는법",
         "석류손질",
         "과일손질",
+        "주방도구"
+      ]
+    },
+    {
+      "no": "10",
+      "name": "꽃 모양 만두 제조기 (바오쯔·찐빵 몰드)",
+      "short": "반죽을 올려 소를 채우고 눌러 덮으면 꽃잎 모양 만두가 완성되는 몰드",
+      "price": 11400,
+      "priceLabel": "11,400원",
+      "delivery": "무료배송",
+      "badges": [
+        "무료배송",
+        "꽃 모양"
+      ],
+      "image": "assets/p10.jpg",
+      "link": "https://link.coupang.com/a/jBoePNRB8u",
+      "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
+      "tags": [
+        "만두틀",
+        "만두만들기",
+        "바오쯔",
+        "찐빵",
+        "꽃만두",
         "주방도구"
       ]
     }
