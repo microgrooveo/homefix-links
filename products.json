@@ -6,8 +6,52 @@
     "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
     "youtube": "https://www.youtube.com/@homepick.instaa"
   },
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "products": [
+    {
+      "no": "14",
+      "name": "홈스타 핑크파워 욕실 찌든때 클리너 (750ml)",
+      "short": "욕실 바닥·변기의 찌든 때에 뿌려 핑크 거품으로 불려 닦는 분무형 욕실 클리너",
+      "price": 11040,
+      "priceLabel": "11,040원",
+      "delivery": "로켓배송",
+      "badges": [
+        "로켓배송",
+        "분무형"
+      ],
+      "image": "assets/p14.jpg",
+      "link": "https://link.coupang.com/a/jGfHC9kTkG",
+      "tags": [
+        "욕실세정제",
+        "욕실청소",
+        "찌든때제거",
+        "화장실청소",
+        "욕실클리너",
+        "청소용품"
+      ]
+    },
+    {
+      "no": "15",
+      "name": "홈스타 보글보글 발포 변기 세정제",
+      "short": "변기에 뿌리면 보글보글 거품이 부풀어 물티슈 없이 닦아내는 발포형 변기 세정제",
+      "price": 3900,
+      "priceLabel": "3,900원",
+      "delivery": "로켓배송",
+      "badges": [
+        "로켓배송",
+        "발포 거품"
+      ],
+      "image": "assets/p15.jpg",
+      "link": "https://link.coupang.com/a/jGfHDeLjBA",
+      "tags": [
+        "변기세정제",
+        "발포세정제",
+        "변기청소",
+        "욕실청소",
+        "거품세정제",
+        "화장실청소"
+      ]
+    },
     {
       "no": "01",
       "name": "1+1 헬스와미 2IN1 바늘 실끼우개 + 실밥제거기",
