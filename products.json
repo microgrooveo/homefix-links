@@ -1,422 +1,510 @@
 {
-  "channel": {
-    "name": "HOMEFIX",
-    "nameKo": "홈픽스",
-    "tagline": "우리집에 딱 필요한 꿀템만 픽!",
-    "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
-    "youtube": "https://www.youtube.com/@homepick.instaa"
+ "channel": {
+  "name": "HOMEFIX",
+  "nameKo": "홈픽스",
+  "tagline": "우리집에 딱 필요한 꿀템만 픽!",
+  "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
+  "youtube": "https://www.youtube.com/@homepick.instaa"
+ },
+ "updated": "2026-12-27",
+ "products": [
+  {
+   "no": "14",
+   "name": "홈스타 핑크파워 욕실 찌든때 클리너 (750ml)",
+   "short": "욕실 바닥·변기의 찌든 때에 뿌려 핑크 거품으로 불려 닦는 분무형 욕실 클리너",
+   "price": 11040,
+   "priceLabel": "11,040원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "분무형"
+   ],
+   "image": "assets/p14.jpg",
+   "link": "https://link.coupang.com/a/jGfHC9kTkG",
+   "tags": [
+    "욕실세정제",
+    "욕실청소",
+    "찌든때제거",
+    "화장실청소",
+    "욕실클리너",
+    "청소용품"
+   ],
+   "video": "https://www.youtube.com/shorts/vAw_I6Ql6fo"
   },
-  "updated": "2026-12-24",
-  "products": [
-    {
-      "no": "14",
-      "name": "홈스타 핑크파워 욕실 찌든때 클리너 (750ml)",
-      "short": "욕실 바닥·변기의 찌든 때에 뿌려 핑크 거품으로 불려 닦는 분무형 욕실 클리너",
-      "price": 11040,
-      "priceLabel": "11,040원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "분무형"
-      ],
-      "image": "assets/p14.jpg",
-      "link": "https://link.coupang.com/a/jGfHC9kTkG",
-      "tags": [
-        "욕실세정제",
-        "욕실청소",
-        "찌든때제거",
-        "화장실청소",
-        "욕실클리너",
-        "청소용품"
-      ],
-      "video": "https://www.youtube.com/shorts/vAw_I6Ql6fo"
-    },
-    {
-      "no": "15",
-      "name": "홈스타 보글보글 발포 변기 세정제",
-      "short": "변기에 뿌리면 보글보글 거품이 부풀어 물티슈 없이 닦아내는 발포형 변기 세정제",
-      "price": 3900,
-      "priceLabel": "3,900원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "발포 거품"
-      ],
-      "image": "assets/p15.jpg",
-      "link": "https://link.coupang.com/a/jGfHDeLjBA",
-      "tags": [
-        "변기세정제",
-        "발포세정제",
-        "변기청소",
-        "욕실청소",
-        "거품세정제",
-        "화장실청소"
-      ],
-      "video": "https://www.youtube.com/shorts/vAw_I6Ql6fo"
-    },
-    {
-      "no": "01",
-      "name": "1+1 헬스와미 2IN1 바늘 실끼우개 + 실밥제거기",
-      "short": "바늘에 실 꿰기 + 옷에 붙은 실밥 떼기, 한 손에 쏙 들어오는 2IN1 수선 도구",
-      "price": 4900,
-      "priceLabel": "4,900원",
-      "delivery": "무료배송",
-      "badges": [
-        "무료배송",
-        "1+1 구성"
-      ],
-      "image": "assets/p01.jpg",
-      "link": "https://link.coupang.com/a/jrliRcUfPU",
-      "tags": [
-        "바느질",
-        "실끼우개",
-        "실밥제거기",
-        "수선",
-        "옷수선",
-        "부자재"
-      ]
-    },
-    {
-      "no": "02",
-      "name": "융풍 겨울 방한 털슬리퍼 EVA 방수 실내화",
-      "short": "물 부어도 안 젖는 EVA 방수 털슬리퍼, 바닥은 미끄럼 방지에 안감은 털로 따뜻하게",
-      "price": 13530,
-      "priceLabel": "13,530원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "무료배송"
-      ],
-      "image": "assets/p02.png",
-      "link": "https://link.coupang.com/a/jpABqoBXRk",
-      "tags": [
-        "슬리퍼",
-        "털슬리퍼",
-        "방수",
-        "겨울",
-        "실내화",
-        "거실화"
-      ]
-    },
-    {
-      "no": "03",
-      "name": "청정세상 붓으로 바르는 곰팡이 제거제 500g (붓포함)",
-      "short": "붓이 달려 있어 벽·실리콘 곰팡이에 바로 발라주는 500g 곰팡이 제거제",
-      "price": 14900,
-      "priceLabel": "14,900원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "붓 포함"
-      ],
-      "image": "assets/p03.png",
-      "link": "https://link.coupang.com/a/jrnmPtIrIa",
-      "tags": [
-        "곰팡이",
-        "곰팡이제거제",
-        "욕실",
-        "실리콘",
-        "청소",
-        "곰팡이제거"
-      ]
-    },
-    {
-      "no": "04",
-      "name": "루시아이 진공펌프 여행용 공병 세트 (펌프형 30ml 4개입)",
-      "short": "누르는 만큼 바닥이 올라와 마지막 한 방울까지 쓰는 진공 펌프 여행용 공병 세트",
-      "price": 12770,
-      "priceLabel": "12,770원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "정가 35% 할인"
-      ],
-      "image": "assets/p04.jpg",
-      "link": "https://link.coupang.com/a/jrqBALYuke",
-      "video": "https://www.youtube.com/shorts/cMaoO0G4fM0",
-      "tags": [
-        "진공공병",
-        "여행공병",
-        "소분용기",
-        "여행준비물",
-        "여행꿀템",
-        "공병"
-      ]
-    },
-    {
-      "no": "05",
-      "name": "EVOKME XHP160.2 손전등 LED 후레쉬 줌 써치라이트 (26650 10000mAh)",
-      "short": "줌 당기면 멀리까지 빛이 꽂히고, 돌리면 사방이 환해지는 충전식 고휘도 손전등",
-      "price": 39900,
-      "priceLabel": "39,900원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "33% 할인"
-      ],
-      "image": "assets/p05.png",
-      "link": "https://link.coupang.com/a/jrruFgNkiG",
-      "tags": [
-        "손전등",
-        "랜턴",
-        "후레쉬",
-        "캠핑",
-        "차박",
-        "정전대비"
-      ]
-    },
-    {
-      "no": "06",
-      "name": "존쿡델리미트 킬바사 소시지, 270g, 2개",
-      "short": "말발굽 모양 그대로 두툼하게 썰어 구우면 되는 정통 폴란드식 스모크 킬바사 (고기 함량 91.85%)",
-      "price": 12590,
-      "priceLabel": "12,590원",
-      "delivery": "로켓프레시",
-      "badges": [
-        "로켓프레시",
-        "25% 할인"
-      ],
-      "image": "assets/p06.png",
-      "link": "https://link.coupang.com/a/jrElTNKzi8",
-      "video": "https://www.youtube.com/shorts/Q8Y41SeP92g",
-      "tags": [
-        "킬바사",
-        "소시지",
-        "스모크소시지",
-        "파스타",
-        "원팬요리",
-        "캠핑요리"
-      ]
-    },
-    {
-      "no": "07",
-      "name": "예그리나 접이식 물기제거 펄프청소기 스펀지 밀대걸레 + 리필패드 3장",
-      "short": "물 쏟은 자리에 대고 쓱 밀면 물기를 그대로 빨아들이는 PVA 스펀지 밀대, 접이식이라 세워서 보관",
-      "price": 9900,
-      "priceLabel": "9,900원",
-      "delivery": "내일 새벽도착",
-      "badges": [
-        "내일 새벽도착",
-        "무료배송",
-        "리필패드 3장"
-      ],
-      "image": "assets/p07.jpg",
-      "link": "https://link.coupang.com/a/jsOcEAlSIm",
-      "tags": [
-        "물걸레",
-        "밀대걸레",
-        "물기제거",
-        "스펀지밀대",
-        "청소",
-        "주방청소"
-      ]
-    },
-    {
-      "no": "08",
-      "name": "블루베리키친 파인애플 커터기",
-      "short": "꼭지만 자르고 돌려 넣으면 껍질과 코어가 한 번에 빠지는 스테인리스 파인애플 커터",
-      "price": 8910,
-      "priceLabel": "8,910원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "스테인리스"
-      ],
-      "image": "assets/p08.jpg",
-      "link": "https://link.coupang.com/a/jxTRGCypci",
-      "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
-      "tags": [
-        "파인애플",
-        "파인애플커터",
-        "파인애플커터기",
-        "파인애플손질",
-        "과일손질",
-        "주방도구"
-      ]
-    },
-    {
-      "no": "09",
-      "name": "석류 껍질 벗기기 도구 (돔형 프레스 + 씨앗 받침 볼)",
-      "short": "석류에 올려 눌러 돌리면 껍질이 갈라지고, 씨앗이 터지지 않은 채로 볼에 받아지는 도구",
-      "price": 9790,
-      "priceLabel": "9,790원",
-      "delivery": "무료배송",
-      "badges": [
-        "무료배송",
-        "볼 포함"
-      ],
-      "image": "assets/p09.jpg",
-      "link": "https://link.coupang.com/a/jxTRGGR12W",
-      "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
-      "tags": [
-        "석류",
-        "석류껍질",
-        "석류까는법",
-        "석류손질",
-        "과일손질",
-        "주방도구"
-      ]
-    },
-    {
-      "no": "10",
-      "name": "꽃 모양 만두 제조기 (바오쯔·찐빵 몰드)",
-      "short": "반죽을 올려 소를 채우고 눌러 덮으면 꽃잎 모양 만두가 완성되는 몰드",
-      "price": 11400,
-      "priceLabel": "11,400원",
-      "delivery": "무료배송",
-      "badges": [
-        "무료배송",
-        "꽃 모양"
-      ],
-      "image": "assets/p10.jpg",
-      "link": "https://link.coupang.com/a/jBoePNRB8u",
-      "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
-      "tags": [
-        "만두틀",
-        "만두만들기",
-        "바오쯔",
-        "찐빵",
-        "꽃만두",
-        "주방도구"
-      ]
-    },
-    {
-      "no": "11",
-      "name": "수선용 실끼우개 (바늘 실꿰기·실뜯개, 그레이)",
-      "short": "실을 끼워 당기기만 하면 작은 바늘귀도 한 번에 꿰어지고, 뒷면 칼날로 남는 실까지 끊어지는 실끼우개",
-      "price": 12000,
-      "priceLabel": "12,000원",
-      "delivery": "무료배송",
-      "badges": [
-        "무료배송",
-        "2in1"
-      ],
-      "image": "assets/p11.jpg",
-      "link": "https://link.coupang.com/a/jBr0LTGVFs",
-      "video": "https://www.youtube.com/shorts/skfJN7upwaY",
-      "tags": [
-        "실끼우개",
-        "바늘실끼우기",
-        "바늘귀",
-        "실꿰기",
-        "수선도구",
-        "바느질"
-      ]
-    },
-    {
-      "no": "12",
-      "name": "소소센스 소매·바지단 고정 자석 클립 6P (혼합색상)",
-      "short": "접은 옷단에 자석으로 착 붙여 수선 없이 소매·바지 길이를 줄이고 고정하는 가죽 마감 클립 6개",
-      "price": 10800,
-      "priceLabel": "10,800원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "6P 세트"
-      ],
-      "image": "assets/p12.jpg",
-      "link": "https://link.coupang.com/a/jBr0LXz9O0",
-      "video": "https://www.youtube.com/shorts/skfJN7upwaY",
-      "tags": [
-        "자석클립",
-        "바지단수선",
-        "소매고정",
-        "밑단클립",
-        "자석홀더",
-        "수선없이"
-      ]
-    },
-    {
-      "no": "13",
-      "name": "패딩 수선 와펜 패치 9종 세트 (열접착)",
-      "short": "구멍 난 자리에 붙여 덮어주면 새 디자인처럼 살아나는 블랙 열접착 와펜 9종 세트",
-      "price": 9800,
-      "priceLabel": "9,800원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "9종 세트"
-      ],
-      "image": "assets/p13.jpg",
-      "link": "https://link.coupang.com/a/jBr0L2A5Se",
-      "video": "https://www.youtube.com/shorts/skfJN7upwaY",
-      "tags": [
-        "와펜",
-        "패치",
-        "수선패치",
-        "열접착와펜",
-        "가죽패치",
-        "옷수선"
-      ]
-    },
-    {
-      "no": "16",
-      "name": "데일리픽 304 스테인리스 유리청소 스퀴지",
-      "short": "창문에 뿌린 거품을 스테인리스 날로 한 번에 쓸어내리는 손잡이형 유리청소 스퀴지",
-      "price": 9900,
-      "priceLabel": "9,900원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "스테인리스"
-      ],
-      "image": "assets/p16.jpg",
-      "link": "https://link.coupang.com/a/jJABmA3gGa",
-      "tags": [
-        "유리창스퀴지",
-        "창문청소",
-        "유리닦이",
-        "물기제거",
-        "스퀴지",
-        "청소도구"
-      ],
-      "video": "https://www.youtube.com/shorts/jqzFuW35TpE"
-    },
-    {
-      "no": "17",
-      "name": "코멧 다용도 청소브러쉬 2p + 미니틈새솔 1p 세트",
-      "short": "가스레인지·기름받이·틈새까지 문질러 닦는 다용도 청소브러쉬 2개와 미니 틈새솔 세트",
-      "price": 3610,
-      "priceLabel": "3,610원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "3P 세트"
-      ],
-      "image": "assets/p17.jpg",
-      "link": "https://link.coupang.com/a/jJABmGiGZM",
-      "tags": [
-        "청소브러시",
-        "틈새청소솔",
-        "주방청소",
-        "가스레인지청소",
-        "청소솔",
-        "청소용품"
-      ],
-      "video": "https://www.youtube.com/shorts/jqzFuW35TpE"
-    },
-    {
-      "no": "18",
-      "name": "코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너",
-      "short": "물통 없이 손잡이를 눌러 뿌리며 닦는 스프레이 밀대걸레와 극세사 패드 5개, 다용도 클리너 세트",
-      "price": 9810,
-      "priceLabel": "9,810원",
-      "delivery": "로켓배송",
-      "badges": [
-        "로켓배송",
-        "패드 5개"
-      ],
-      "image": "assets/p18.jpg",
-      "link": "https://link.coupang.com/a/jJABmLWCNo",
-      "tags": [
-        "물걸레밀대",
-        "스프레이밀대걸레",
-        "바닥청소",
-        "극세사패드",
-        "밀대걸레",
-        "청소용품"
-      ],
-      "video": "https://www.youtube.com/shorts/jqzFuW35TpE"
-    }
-  ]
+  {
+   "no": "15",
+   "name": "홈스타 보글보글 발포 변기 세정제",
+   "short": "변기에 뿌리면 보글보글 거품이 부풀어 물티슈 없이 닦아내는 발포형 변기 세정제",
+   "price": 3900,
+   "priceLabel": "3,900원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "발포 거품"
+   ],
+   "image": "assets/p15.jpg",
+   "link": "https://link.coupang.com/a/jGfHDeLjBA",
+   "tags": [
+    "변기세정제",
+    "발포세정제",
+    "변기청소",
+    "욕실청소",
+    "거품세정제",
+    "화장실청소"
+   ],
+   "video": "https://www.youtube.com/shorts/vAw_I6Ql6fo"
+  },
+  {
+   "no": "01",
+   "name": "1+1 헬스와미 2IN1 바늘 실끼우개 + 실밥제거기",
+   "short": "바늘에 실 꿰기 + 옷에 붙은 실밥 떼기, 한 손에 쏙 들어오는 2IN1 수선 도구",
+   "price": 4900,
+   "priceLabel": "4,900원",
+   "delivery": "무료배송",
+   "badges": [
+    "무료배송",
+    "1+1 구성"
+   ],
+   "image": "assets/p01.jpg",
+   "link": "https://link.coupang.com/a/jrliRcUfPU",
+   "tags": [
+    "바느질",
+    "실끼우개",
+    "실밥제거기",
+    "수선",
+    "옷수선",
+    "부자재"
+   ]
+  },
+  {
+   "no": "02",
+   "name": "융풍 겨울 방한 털슬리퍼 EVA 방수 실내화",
+   "short": "물 부어도 안 젖는 EVA 방수 털슬리퍼, 바닥은 미끄럼 방지에 안감은 털로 따뜻하게",
+   "price": 13530,
+   "priceLabel": "13,530원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "무료배송"
+   ],
+   "image": "assets/p02.png",
+   "link": "https://link.coupang.com/a/jpABqoBXRk",
+   "tags": [
+    "슬리퍼",
+    "털슬리퍼",
+    "방수",
+    "겨울",
+    "실내화",
+    "거실화"
+   ]
+  },
+  {
+   "no": "03",
+   "name": "청정세상 붓으로 바르는 곰팡이 제거제 500g (붓포함)",
+   "short": "붓이 달려 있어 벽·실리콘 곰팡이에 바로 발라주는 500g 곰팡이 제거제",
+   "price": 14900,
+   "priceLabel": "14,900원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "붓 포함"
+   ],
+   "image": "assets/p03.png",
+   "link": "https://link.coupang.com/a/jrnmPtIrIa",
+   "tags": [
+    "곰팡이",
+    "곰팡이제거제",
+    "욕실",
+    "실리콘",
+    "청소",
+    "곰팡이제거"
+   ]
+  },
+  {
+   "no": "04",
+   "name": "루시아이 진공펌프 여행용 공병 세트 (펌프형 30ml 4개입)",
+   "short": "누르는 만큼 바닥이 올라와 마지막 한 방울까지 쓰는 진공 펌프 여행용 공병 세트",
+   "price": 12770,
+   "priceLabel": "12,770원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "정가 35% 할인"
+   ],
+   "image": "assets/p04.jpg",
+   "link": "https://link.coupang.com/a/jrqBALYuke",
+   "video": "https://www.youtube.com/shorts/cMaoO0G4fM0",
+   "tags": [
+    "진공공병",
+    "여행공병",
+    "소분용기",
+    "여행준비물",
+    "여행꿀템",
+    "공병"
+   ]
+  },
+  {
+   "no": "05",
+   "name": "EVOKME XHP160.2 손전등 LED 후레쉬 줌 써치라이트 (26650 10000mAh)",
+   "short": "줌 당기면 멀리까지 빛이 꽂히고, 돌리면 사방이 환해지는 충전식 고휘도 손전등",
+   "price": 39900,
+   "priceLabel": "39,900원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "33% 할인"
+   ],
+   "image": "assets/p05.png",
+   "link": "https://link.coupang.com/a/jrruFgNkiG",
+   "tags": [
+    "손전등",
+    "랜턴",
+    "후레쉬",
+    "캠핑",
+    "차박",
+    "정전대비"
+   ]
+  },
+  {
+   "no": "06",
+   "name": "존쿡델리미트 킬바사 소시지, 270g, 2개",
+   "short": "말발굽 모양 그대로 두툼하게 썰어 구우면 되는 정통 폴란드식 스모크 킬바사 (고기 함량 91.85%)",
+   "price": 12590,
+   "priceLabel": "12,590원",
+   "delivery": "로켓프레시",
+   "badges": [
+    "로켓프레시",
+    "25% 할인"
+   ],
+   "image": "assets/p06.png",
+   "link": "https://link.coupang.com/a/jrElTNKzi8",
+   "video": "https://www.youtube.com/shorts/Q8Y41SeP92g",
+   "tags": [
+    "킬바사",
+    "소시지",
+    "스모크소시지",
+    "파스타",
+    "원팬요리",
+    "캠핑요리"
+   ]
+  },
+  {
+   "no": "07",
+   "name": "예그리나 접이식 물기제거 펄프청소기 스펀지 밀대걸레 + 리필패드 3장",
+   "short": "물 쏟은 자리에 대고 쓱 밀면 물기를 그대로 빨아들이는 PVA 스펀지 밀대, 접이식이라 세워서 보관",
+   "price": 9900,
+   "priceLabel": "9,900원",
+   "delivery": "내일 새벽도착",
+   "badges": [
+    "내일 새벽도착",
+    "무료배송",
+    "리필패드 3장"
+   ],
+   "image": "assets/p07.jpg",
+   "link": "https://link.coupang.com/a/jsOcEAlSIm",
+   "tags": [
+    "물걸레",
+    "밀대걸레",
+    "물기제거",
+    "스펀지밀대",
+    "청소",
+    "주방청소"
+   ]
+  },
+  {
+   "no": "08",
+   "name": "블루베리키친 파인애플 커터기",
+   "short": "꼭지만 자르고 돌려 넣으면 껍질과 코어가 한 번에 빠지는 스테인리스 파인애플 커터",
+   "price": 8910,
+   "priceLabel": "8,910원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "스테인리스"
+   ],
+   "image": "assets/p08.jpg",
+   "link": "https://link.coupang.com/a/jxTRGCypci",
+   "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
+   "tags": [
+    "파인애플",
+    "파인애플커터",
+    "파인애플커터기",
+    "파인애플손질",
+    "과일손질",
+    "주방도구"
+   ]
+  },
+  {
+   "no": "09",
+   "name": "석류 껍질 벗기기 도구 (돔형 프레스 + 씨앗 받침 볼)",
+   "short": "석류에 올려 눌러 돌리면 껍질이 갈라지고, 씨앗이 터지지 않은 채로 볼에 받아지는 도구",
+   "price": 9790,
+   "priceLabel": "9,790원",
+   "delivery": "무료배송",
+   "badges": [
+    "무료배송",
+    "볼 포함"
+   ],
+   "image": "assets/p09.jpg",
+   "link": "https://link.coupang.com/a/jxTRGGR12W",
+   "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
+   "tags": [
+    "석류",
+    "석류껍질",
+    "석류까는법",
+    "석류손질",
+    "과일손질",
+    "주방도구"
+   ]
+  },
+  {
+   "no": "10",
+   "name": "꽃 모양 만두 제조기 (바오쯔·찐빵 몰드)",
+   "short": "반죽을 올려 소를 채우고 눌러 덮으면 꽃잎 모양 만두가 완성되는 몰드",
+   "price": 11400,
+   "priceLabel": "11,400원",
+   "delivery": "무료배송",
+   "badges": [
+    "무료배송",
+    "꽃 모양"
+   ],
+   "image": "assets/p10.jpg",
+   "link": "https://link.coupang.com/a/jBoePNRB8u",
+   "video": "https://www.youtube.com/shorts/VlXeBsBPIx8",
+   "tags": [
+    "만두틀",
+    "만두만들기",
+    "바오쯔",
+    "찐빵",
+    "꽃만두",
+    "주방도구"
+   ]
+  },
+  {
+   "no": "11",
+   "name": "수선용 실끼우개 (바늘 실꿰기·실뜯개, 그레이)",
+   "short": "실을 끼워 당기기만 하면 작은 바늘귀도 한 번에 꿰어지고, 뒷면 칼날로 남는 실까지 끊어지는 실끼우개",
+   "price": 12000,
+   "priceLabel": "12,000원",
+   "delivery": "무료배송",
+   "badges": [
+    "무료배송",
+    "2in1"
+   ],
+   "image": "assets/p11.jpg",
+   "link": "https://link.coupang.com/a/jBr0LTGVFs",
+   "video": "https://www.youtube.com/shorts/skfJN7upwaY",
+   "tags": [
+    "실끼우개",
+    "바늘실끼우기",
+    "바늘귀",
+    "실꿰기",
+    "수선도구",
+    "바느질"
+   ]
+  },
+  {
+   "no": "12",
+   "name": "소소센스 소매·바지단 고정 자석 클립 6P (혼합색상)",
+   "short": "접은 옷단에 자석으로 착 붙여 수선 없이 소매·바지 길이를 줄이고 고정하는 가죽 마감 클립 6개",
+   "price": 10800,
+   "priceLabel": "10,800원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "6P 세트"
+   ],
+   "image": "assets/p12.jpg",
+   "link": "https://link.coupang.com/a/jBr0LXz9O0",
+   "video": "https://www.youtube.com/shorts/skfJN7upwaY",
+   "tags": [
+    "자석클립",
+    "바지단수선",
+    "소매고정",
+    "밑단클립",
+    "자석홀더",
+    "수선없이"
+   ]
+  },
+  {
+   "no": "13",
+   "name": "패딩 수선 와펜 패치 9종 세트 (열접착)",
+   "short": "구멍 난 자리에 붙여 덮어주면 새 디자인처럼 살아나는 블랙 열접착 와펜 9종 세트",
+   "price": 9800,
+   "priceLabel": "9,800원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "9종 세트"
+   ],
+   "image": "assets/p13.jpg",
+   "link": "https://link.coupang.com/a/jBr0L2A5Se",
+   "video": "https://www.youtube.com/shorts/skfJN7upwaY",
+   "tags": [
+    "와펜",
+    "패치",
+    "수선패치",
+    "열접착와펜",
+    "가죽패치",
+    "옷수선"
+   ]
+  },
+  {
+   "no": "16",
+   "name": "데일리픽 304 스테인리스 유리청소 스퀴지",
+   "short": "창문에 뿌린 거품을 스테인리스 날로 한 번에 쓸어내리는 손잡이형 유리청소 스퀴지",
+   "price": 9900,
+   "priceLabel": "9,900원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "스테인리스"
+   ],
+   "image": "assets/p16.jpg",
+   "link": "https://link.coupang.com/a/jJABmA3gGa",
+   "tags": [
+    "유리창스퀴지",
+    "창문청소",
+    "유리닦이",
+    "물기제거",
+    "스퀴지",
+    "청소도구"
+   ],
+   "video": "https://www.youtube.com/shorts/jqzFuW35TpE"
+  },
+  {
+   "no": "17",
+   "name": "코멧 다용도 청소브러쉬 2p + 미니틈새솔 1p 세트",
+   "short": "가스레인지·기름받이·틈새까지 문질러 닦는 다용도 청소브러쉬 2개와 미니 틈새솔 세트",
+   "price": 3610,
+   "priceLabel": "3,610원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "3P 세트"
+   ],
+   "image": "assets/p17.jpg",
+   "link": "https://link.coupang.com/a/jJABmGiGZM",
+   "tags": [
+    "청소브러시",
+    "틈새청소솔",
+    "주방청소",
+    "가스레인지청소",
+    "청소솔",
+    "청소용품"
+   ],
+   "video": "https://www.youtube.com/shorts/jqzFuW35TpE"
+  },
+  {
+   "no": "18",
+   "name": "코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너",
+   "short": "물통 없이 손잡이를 눌러 뿌리며 닦는 스프레이 밀대걸레와 극세사 패드 5개, 다용도 클리너 세트",
+   "price": 9810,
+   "priceLabel": "9,810원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "패드 5개"
+   ],
+   "image": "assets/p18.jpg",
+   "link": "https://link.coupang.com/a/jJABmLWCNo",
+   "tags": [
+    "물걸레밀대",
+    "스프레이밀대걸레",
+    "바닥청소",
+    "극세사패드",
+    "밀대걸레",
+    "청소용품"
+   ],
+   "video": "https://www.youtube.com/shorts/jqzFuW35TpE"
+  },
+  {
+   "no": "19",
+   "name": "SOVI 전동 청소솔 무선 욕실 화장실 청소기 각도 길이조절 7종 브러시 분당 400회전",
+   "short": "각도·길이를 조절해 타일 줄눈과 구석까지 회전 브러시로 닦는 무선 전동 청소솔 (브러시 7종)",
+   "price": 19990,
+   "priceLabel": "19,990원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "브러시 7종"
+   ],
+   "image": "assets/p19.jpg",
+   "link": "https://link.coupang.com/a/jOgBbgB1y0",
+   "tags": [
+    "전동청소솔",
+    "무선청소솔",
+    "타일청소",
+    "줄눈청소",
+    "욕실청소기",
+    "회전브러시"
+   ]
+  },
+  {
+   "no": "20",
+   "name": "월드크린 스텐 틈새 청소솔 미디움 나일론, 혼합색상, 2개",
+   "short": "수납장과 벽 사이 좁은 틈새에 쏙 들어가 먼지를 긁어내는 스테인리스 손잡이 틈새 청소솔 2개",
+   "price": 12000,
+   "priceLabel": "12,000원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "2개 세트"
+   ],
+   "image": "assets/p20.jpg",
+   "link": "https://link.coupang.com/a/jOgBbkvfIy",
+   "tags": [
+    "틈새청소솔",
+    "틈새브러시",
+    "틈새청소",
+    "수납장청소",
+    "청소솔",
+    "청소용품"
+   ]
+  },
+  {
+   "no": "21",
+   "name": "월드크린 멀티플 극세사 행주 소형 핑크, 10개",
+   "short": "샹들리에 크리스털·수납장 상판까지 얼룩 없이 닦아내는 극세사 행주 10장",
+   "price": 7900,
+   "priceLabel": "7,900원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "10장"
+   ],
+   "image": "assets/p21.jpg",
+   "link": "https://link.coupang.com/a/jOgBbp7HSC",
+   "tags": [
+    "극세사행주",
+    "극세사천",
+    "청소행주",
+    "행주",
+    "다용도행주",
+    "청소용품"
+   ]
+  },
+  {
+   "no": "22",
+   "name": "쓰리엠 다목적 오렌지 세정제",
+   "short": "샹들리에·수납장·욕실까지 뿌려서 닦는 3M 분무형 다목적 세정제",
+   "price": 4660,
+   "priceLabel": "4,660원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "분무형"
+   ],
+   "image": "assets/p22.jpg",
+   "link": "https://link.coupang.com/a/jOgBbvtLu8",
+   "tags": [
+    "다목적세정제",
+    "세정제",
+    "주방세정제",
+    "오렌지세정제",
+    "3M",
+    "청소용품"
+   ]
+  }
+ ]
 }
