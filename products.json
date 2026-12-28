@@ -6,8 +6,31 @@
   "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
   "youtube": "https://www.youtube.com/@homepick.instaa"
  },
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "products": [
+  {
+   "no": "23",
+   "name": "4in 1 해동 도마 양면 강판 칼갈이 포함 빠른 트레이 직사각형 고기 냉동육",
+   "short": "꽁꽁 언 고기·생선은 올려서 빠르게 해동, 뒤집으면 도마·강판·칼 갈이까지 한 장으로",
+   "price": 20800,
+   "priceLabel": "20,800원",
+   "delivery": "무료배송",
+   "badges": [
+    "무료배송",
+    "4in1"
+   ],
+   "image": "assets/p23.jpg",
+   "link": "https://link.coupang.com/a/jQHmjSyice",
+   "tags": [
+    "해동도마",
+    "해동트레이",
+    "해동판",
+    "양면도마",
+    "강판",
+    "칼갈이",
+    "주방용품"
+   ]
+  },
   {
    "no": "14",
    "name": "홈스타 핑크파워 욕실 찌든때 클리너 (750ml)",
