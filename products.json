@@ -6,8 +6,31 @@
   "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
   "youtube": "https://www.youtube.com/@homepick.instaa"
  },
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "products": [
+  {
+   "no": "24",
+   "name": "GOOLOO A3 3000A 점프스타터 올인원 에어점프 보조배터리 긴급시동 점프스타터+스마트 점프 케이블+파우치백",
+   "short": "겨울 시동 방전 걱정 끝 — 점프스타터·에어펌프·보조배터리·LED 조명까지 하나로",
+   "price": 85400,
+   "priceLabel": "85,400원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "25% 할인"
+   ],
+   "image": "assets/p24.jpg",
+   "link": "https://link.coupang.com/a/jSl2ldx1TU",
+   "tags": [
+    "점프스타터",
+    "자동차점프스타터",
+    "배터리방전",
+    "에어펌프",
+    "타이어공기압",
+    "보조배터리",
+    "차량용품"
+   ]
+  },
   {
    "no": "23",
    "name": "4in 1 해동 도마 양면 강판 칼갈이 포함 빠른 트레이 직사각형 고기 냉동육",
