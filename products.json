@@ -6,8 +6,32 @@
   "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
   "youtube": "https://www.youtube.com/@homepick.instaa"
  },
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "products": [
+  {
+   "no": "25",
+   "name": "아루아 사계절 실리콘 문풍지 5m",
+   "short": "문틀에 그대로 붙이기만 하면 끝 — 찬바람·미세먼지·벌레까지 막아주는 투명 실리콘 문풍지 5m",
+   "price": 4900,
+   "priceLabel": "4,900원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "반투명 실리콘",
+    "3M 접착"
+   ],
+   "image": "assets/p25.jpg",
+   "link": "https://link.coupang.com/a/jT7p6jXqpw",
+   "tags": [
+    "문풍지",
+    "실리콘문풍지",
+    "창문문풍지",
+    "현관문문풍지",
+    "외풍차단",
+    "단열",
+    "겨울용품"
+   ]
+  },
   {
    "no": "24",
    "name": "GOOLOO A3 3000A 점프스타터 올인원 에어점프 보조배터리 긴급시동 점프스타터+스마트 점프 케이블+파우치백",
