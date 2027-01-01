@@ -6,8 +6,33 @@
   "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
   "youtube": "https://www.youtube.com/@homepick.instaa"
  },
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "products": [
+  {
+   "no": "26",
+   "name": "에버튼하우스 와플메이커 (미니 1구)",
+   "short": "반죽만 부으면 3분 만에 겨울방학 아이 간식 — 손바닥만 한 미니 와플메이커",
+   "price": 10900,
+   "priceLabel": "10,900원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "미니 1구",
+    "논스틱 코팅"
+   ],
+   "image": "assets/p26.jpg",
+   "link": "https://link.coupang.com/a/jXritq1Kmq",
+   "tags": [
+    "미니와플메이커",
+    "와플메이커",
+    "홈베이킹",
+    "아이간식",
+    "간식메이커",
+    "겨울방학간식",
+    "주방용품"
+   ],
+   "video": ""
+  },
   {
    "no": "25",
    "name": "아루아 사계절 실리콘 문풍지 5m",
