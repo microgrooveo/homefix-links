@@ -6,8 +6,31 @@
   "intro": "영상에 나온 그 제품, 번호로 바로 찾아보세요.",
   "youtube": "https://www.youtube.com/@homepick.instaa"
  },
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "products": [
+  {
+   "no": "27",
+   "name": "코멧 홈 포근 플리스 똑딱이 담요",
+   "short": "소파에서 자꾸 흘러내리던 담요 — 똑딱이로 어깨에 숄처럼 고정하는 포근 플리스 담요",
+   "price": 9990,
+   "priceLabel": "9,990원",
+   "delivery": "로켓배송",
+   "badges": [
+    "로켓배송",
+    "골드박스",
+    "똑딱이"
+   ],
+   "image": "assets/p27.jpg",
+   "link": "https://link.coupang.com/a/jYIfz0kvkW",
+   "tags": [
+    "똑딱이담요",
+    "어깨담요",
+    "무릎담요",
+    "플리스담요",
+    "겨울살림",
+    "살림템"
+   ]
+  },
   {
    "no": "26",
    "name": "에버튼하우스 와플메이커 (미니 1구)",
